@@ -2,18 +2,19 @@ import React from "react";
 
 const packages = [
 	{
-		title: "Summer Getaway",
-		img: "/assets/WhatsApp Image 2025-06-02 at 8.02.58 PM.jpeg",
+		title: "3 BHK - Offer Available",
+		img: "/assets/Grey Modern Professional Business Project Presentation(1).png",
 		link: "#",
 	},
 	{
-		title: "Stay 4 - Pay 3",
-		img: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM (1).jpeg",
+		title: "Luxury 4 BHK",
+		img: "/assets/Grey Modern Professional Business Project Presentation(2).png",
+		// img: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM (1).jpeg",
 		link: "#",
 	},
 	{
-		title: "All Inclusive Package",
-		img: "/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM (2).jpeg",
+		title: "5 BHK - Exclusive Offer",
+		img: "/assets/Grey Modern Professional Business Project Presentation(3).png",
 		link: "#",
 	},
 ];
@@ -25,36 +26,37 @@ export default function Gallery() {
 				{/* Top Left */}
 				<div className="relative h-full w-full">
 					<img
-						src="/assets/WhatsApp Image 2025-06-02 at 8.02.59 PM.jpeg"
+						// src="/assets/WhatsApp Image 2025-06-02 at 8.02.59 PM.jpeg"
+						src="/assets/Grey Modern Professional Business Project Presentation(1).png"
 						alt="One Bed Jungle Villas"
-						className="w-full h-full object-cover"
+						className="w-full h-full "
 						draggable={false}
 					/>
 					{/* Vertical Text */}
-					<div className="absolute left-4 top-1/2 -translate-y-1/2 flex flex-col items-center select-none">
+					{/* <div className="absolute left-4 top-1/2 -translate-y-1/2 flex flex-col items-center select-none">
 						<span className="text-white text-xs tracking-widest font-light opacity-90 rotate-[-90deg] whitespace-nowrap">
 							THE VILLAS
 						</span>
-						<span className="text-white text-lg -mt-2">&#8595;</span>
-					</div>
+						<span className="text-white font-bold -mt-2">&#8595;</span>
+					</div> */}
 					{/* Overlay Content */}
 					<div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/60 via-black/10 to-transparent">
-						<h2 className="text-white text-2xl md:text-3xl font-light mb-2">
-							ONE BED JUNGLE VILLAS
+						{/* <h2 className="text-teal-900 text-2xl md:text-3xl font-light mb-2">
+							A Luxury 3 BHK
 						</h2>
 						<p className="text-white text-lg font-light mb-6 opacity-90">
 							views that stretch for miles...
-						</p>
+						</p> */}
 						<div className="flex items-center gap-4">
 							<div className="text-white text-2xl font-light">
 								<span className="text-base font-normal mr-1">from</span>
 								$1,024
 							</div>
 							<a
-								href="#"
+								href="/property"
 								className="bg-green-600 hover:bg-green-700 text-white text-xs px-6 py-3 rounded transition font-medium"
 							>
-								BOOK THIS VILLA &rarr;
+								BOOK THIS 3 BHK &rarr;
 							</a>
 						</div>
 					</div>
@@ -62,7 +64,8 @@ export default function Gallery() {
 				{/* Top Right */}
 				<div className="relative h-full w-full">
 					<img
-						src="/assets/WhatsApp Image 2025-06-02 at 8.03.00 PM.jpeg"
+						// src="/assets/WhatsApp Image 2025-06-02 at 8.03.00 PM.jpeg"
+						src="/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM (2).jpeg"
 						alt="View All Villas"
 						className="w-full h-full object-cover"
 						draggable={false}
@@ -88,7 +91,10 @@ export default function Gallery() {
 					{/* Vertical Text */}
 					<div className="absolute left-4 top-1/2 -translate-y-1/2 flex flex-col items-center select-none">
 						<span className="text-white text-xs tracking-widest font-light opacity-90 rotate-[-90deg] whitespace-nowrap">
+						<a href="/property">
+						
 							VIEW ALL OFFERS
+						</a>
 						</span>
 					</div>
 				</div>

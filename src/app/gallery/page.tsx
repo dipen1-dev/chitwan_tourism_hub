@@ -1,4 +1,5 @@
 "use client";
+import Navbar from "@/component/Navbar";
 import { useState } from "react";
 
 const categories = [
@@ -12,38 +13,22 @@ const categories = [
 ];
 
 const images = [
-  {
-    url: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
-    category: "ISLAND",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80",
-    category: "ISLAND",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
-    category: "VILLAS",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=80",
-    category: "VILLAS",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1465156799763-2c087c332922?auto=format&fit=crop&w=800&q=80",
-    category: "EXPERIENCES",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80",
-    category: "DINING",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1465101178521-c1a9136a3c5a?auto=format&fit=crop&w=800&q=80",
-    category: "WELLNESS",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80",
-    category: "WEDDINGS",
-  },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.02.58 PM.jpeg", category: "ISLAND" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.02.59 PM.jpeg", category: "ISLAND" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.02.59 PM (1).jpeg", category: "VILLAS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.00 PM.jpeg", category: "VILLAS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.00 PM (1).jpeg", category: "EXPERIENCES" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.00 PM (2).jpeg", category: "DINING" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM.jpeg", category: "WELLNESS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM (1).jpeg", category: "WEDDINGS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM (2).jpeg", category: "ISLAND" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM.jpeg", category: "VILLAS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM (1).jpeg", category: "EXPERIENCES" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM (2).jpeg", category: "DINING" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.03 PM.jpeg", category: "WELLNESS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.03 PM (1).jpeg", category: "WEDDINGS" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.04 PM.jpeg", category: "ISLAND" },
+  { url: "/assets/WhatsApp Image 2025-06-02 at 8.03.04 PM (1).jpeg", category: "VILLAS" },
 ];
 
 export default function GalleryPage() {
@@ -55,7 +40,9 @@ export default function GalleryPage() {
       : images.filter((img) => img.category === selected);
 
   return (
-    <div className="min-h-screen pt-24 bg-gray-600">
+    <>
+    <Navbar />
+    <div className="min-h-screen pt-24 bg-white-600">
       <h1 className="text-5xl font-light tracking-wide text-center mt-8 mb-10">
         GALLERY
       </h1>
@@ -74,7 +61,7 @@ export default function GalleryPage() {
                 selected === cat
                   ? "0 2px 8px 0 rgba(0,0,0,0.03)"
                   : undefined,
-            }}
+                }}
           >
             {cat}
           </button>
@@ -82,7 +69,7 @@ export default function GalleryPage() {
       </div>
       <div className="grid grid-cols-4 gap-4 px-8 pb-16">
         {filtered.map((img, i) => (
-          <div key={i} className="w-full h-64 overflow-hidden rounded">
+          <div key={i} className="w-full h-64 overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={img.url}
@@ -94,5 +81,6 @@ export default function GalleryPage() {
         ))}
       </div>
     </div>
+        </>
   );
 }
