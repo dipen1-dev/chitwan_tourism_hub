@@ -22,9 +22,9 @@ export default function Footer() {
               Top offer updates for a perfect stay at the picturesque island resort
             </div>
           </div> */}
-          <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-2 rounded transition flex items-center justify-center mx-auto md:mx-0 mt-2 md:mt-0 text-sm font-medium">
+          {/* <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-2 rounded transition flex items-center justify-center mx-auto md:mx-0 mt-2 md:mt-0 text-sm font-medium">
             SIGN UP <span className="ml-2">✔</span>
-          </button>
+          </button> */}
         </div>
         {/* Social Icons */}
         <div className="flex space-x-4 mb-6">
@@ -44,17 +44,12 @@ export default function Footer() {
         {/* Links */}
         <div className="w-full border-t border-gray-200 pt-6 pb-2">
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-gray-500 font-medium">
-            <a href="#">LOCATION & ACCESS</a>
-            <a href="#">MEDIA</a>
-            <a href="#">DONATION POLICY</a>
-            <a href="#">CAREERS & INTERNSHIPS</a>
-            <a href="#">BLOG</a>
-            <a href="#">ABOUT</a>
-            <a href="#">PRIVACY POLICY</a>
-            <a href="#">TERMS & CONDITIONS</a>
-            <a href="#">SITEMAP</a>
-            <a href="#">AWARDS</a>
-            <a href="#">CONTACT</a>
+            <a href="/">Home</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/property">Properties</a>
+            <a href="/contact">Contact</a>
+            <a href="/about">About</a>
+       
           </div>
         </div>
         {/* Address */}

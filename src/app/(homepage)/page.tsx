@@ -16,8 +16,8 @@ const HomePage = () => {
       <div className="space-y-16">
         <Hero />
         <Info />
-        <Gallery />
         <LandDesign/>
+        <Gallery />
         <Services />
         <About />
       </div>

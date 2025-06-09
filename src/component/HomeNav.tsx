@@ -40,7 +40,7 @@ export default function HomeNavbar() {
               scrolled ? "text-teal-700" : "text-white"
             }`}
           >
-            Chitwan Hub
+            Chitwan Tourism Hub
           </span>
         </div>
         {/* Nav Links */}
