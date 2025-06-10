@@ -1,6 +1,7 @@
 'use client'
 import Navbar from '@/component/Navbar';
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 
 const properties = [
 	{
@@ -24,12 +25,12 @@ const properties = [
 		desc: 'Experience luxury living in our 5 BHK villa, ROUND FLOOR PLAN Total Area- 1445.00 sq.ft. Total Built up area-2733.00 sq.ft. FIRST FLOOR PLANTotal Area- 1288.00sq.ft.',
 		img: '/assets/Grey Modern Professional Business Project Presentation(3).png'
 	},
-	
 ];
 
 export default function PropertySlider() {
 	const [currentIndex, setCurrentIndex] = useState(0);
 	const curr = properties[currentIndex];
+	const router = useRouter();
 
 	const prevSlide = () => setCurrentIndex((i) => (i - 1 + properties.length) % properties.length);
 	const nextSlide = () => setCurrentIndex((i) => (i + 1) % properties.length);
@@ -37,7 +38,8 @@ export default function PropertySlider() {
 	return (
 		<>
 		<Navbar/>
-		<div className="flex mt-16 h-screen relative bg-white"> {/* removed overflow-hidden */}
+		{/* Desktop */}
+		<div className="hidden md:flex mt-16 h-screen relative bg-white">
 			{/* Navigation - Left */}
 			<nav className="w-1/8 bg-white/80 flex flex-col justify-center items-end pr-8 z-10">
 				<ul className="space-y-12">
@@ -56,7 +58,6 @@ export default function PropertySlider() {
 					))}
 				</ul>
 			</nav>
-
 			{/* Slider Image - Center */}
 			<div className="relative w-3/5 flex items-center justify-center">
 				<img
@@ -65,11 +66,8 @@ export default function PropertySlider() {
 					className="w-full h-full"
 					style={{ minHeight: '100vh' }}
 					draggable={true}
-					// show full image
 					loading="lazy"
-
-					/>
-				{/* Overlay for gradient effect */}
+				/>
 				<div className="absolute inset-0 via-transparent to-transparent pointer-events-none" />
 				{/* Slider Controls */}
 				<button
@@ -87,32 +85,90 @@ export default function PropertySlider() {
 					&#10095;
 				</button>
 			</div>
-
 			{/* Content - Right */}
 			<div className="relative w-2/5 flex flex-col justify-center items-center z-10">
-        <div className="bg-white/70 rounded-lg p-10 mx-8 flex flex-col items-center max-h-[90vh] overflow-auto">
-            <h1 className="text-3xl font-semibold mb-2 text-gray-800 text-center">{curr.title}</h1>
-            <p className="text-lg text-gray-600 mb-6 text-center">{curr.subtitle}</p>
-            <div className="flex items-center mb-6 w-full justify-center">
-                <button className="flex items-center bg-teal-600 hover:bg-teal-700 transition px-6 py-2 text-white font-medium text-base w-full max-w-xs shadow-none rounded-none">
-                    <div className="flex flex-col items-start pr-4">
-                        <span className="text-xs text-white/70 font-normal leading-none mb-0.5">FROM</span>
-                        <span className="text-lg font-semibold leading-none">{curr.price}</span>
-                    </div>
-                    <div className="h-8 border-l border-white/40 mx-4"></div>
-                    <span className="flex-1 text-left font-medium">Book Today(Negotiable)</span>
-                    <span className="ml-2 text-lg font-light">&#8594;</span>
-                </button>
-            </div>
-            <p className="text-gray-800 leading-relaxed mb-6 text-center">{curr.desc}</p>
-            <button
-                className="w-full bg-gray-500 text-white py-2 text-base font-medium tracking-wide mb-4 shadow-none rounded-none hover:bg-gray-600 transition"
-            >
-                CONTACT
-            </button>
-        </div>
-    </div>
+				<div className="bg-white/70 rounded-lg p-10 mx-8 flex flex-col items-center max-h-[90vh] overflow-auto">
+					<h1 className="text-3xl font-semibold mb-2 text-gray-800 text-center">{curr.title}</h1>
+					<p className="text-lg text-gray-600 mb-6 text-center">{curr.subtitle}</p>
+					<div className="flex items-center mb-6 w-full justify-center">
+						<button
+							onClick={() => router.push('/contact')}
+							className="flex items-center bg-teal-600 hover:bg-teal-700 transition px-6 py-2 text-white font-medium text-base w-full max-w-xs shadow-none rounded-none"
+						>
+							<div className="flex flex-col items-start pr-4">
+								<span className="text-xs text-white/70 font-normal leading-none mb-0.5">FROM</span>
+								<span className="text-lg font-semibold leading-none">{curr.price}</span>
+							</div>
+							<div className="h-8 border-l border-white/40 mx-4"></div>
+							<span className="flex-1 text-left font-medium">Book Today(Negotiable)</span>
+							<span className="ml-2 text-lg font-light">&#8594;</span>
+						</button>
+					</div>
+					<p className="text-gray-800 leading-relaxed mb-6 text-center">{curr.desc}</p>
+					<button
+						className="w-full bg-gray-500 text-white py-2 text-base font-medium tracking-wide mb-4 shadow-none rounded-none hover:bg-gray-600 transition"
+						onClick={() => router.push('/property')}
+					>
+						CONTACT
+					</button>
+				</div>
+			</div>
 		</div>
-					</>
+		{/* Mobile & Tablet */}
+		<div className="md:hidden flex flex-col min-h-screen pt-20 bg-white">
+			<div className="w-full flex flex-col items-center">
+				<div className="relative w-full">
+					<img
+						src={curr.img}
+						alt={curr.title}
+						className="w-full h-56 object-cover"
+						draggable={true}
+						loading="lazy"
+					/>
+					{/* Arrows */}
+					<button
+						onClick={prevSlide}
+						className="absolute left-2 top-1/2 transform -translate-y-1/2 text-gray-700 text-2xl bg-white/80 hover:bg-teal-100 w-8 h-8 flex items-center justify-center z-20 transition-all shadow"
+						aria-label="Previous"
+					>
+						&#10094;
+					</button>
+					<button
+						onClick={nextSlide}
+						className="absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-700 text-2xl bg-white/80 hover:bg-teal-100 w-8 h-8 flex items-center justify-center z-20 transition-all shadow"
+						aria-label="Next"
+					>
+						&#10095;
+					</button>
+				</div>
+				<div className="w-full flex flex-col items-center px-4 py-8">
+					<h1 className="text-2xl font-semibold mb-2 text-gray-800 text-center">{curr.title}</h1>
+					<p className="text-base text-gray-600 mb-4 text-center">{curr.subtitle}</p>
+					<div className="flex items-center mb-6 w-full justify-center">
+						<button
+							onClick={() => router.push('/contact')}
+							className="flex items-center bg-teal-600 hover:bg-teal-700 transition px-6 py-2 text-white font-medium text-base max-w-xs shadow-none rounded-none"
+							style={{ width: "auto" }}
+						>
+							<div className="flex flex-col items-start pr-4">
+								<span className="text-xs text-white/70 font-normal leading-none mb-0.5">FROM</span>
+								<span className="text-lg font-semibold leading-none">{curr.price}</span>
+							</div>
+							<div className="h-8 border-l border-white/40 mx-4"></div>
+							<span className="flex-1 text-left font-medium">Book Today(Negotiable)</span>
+							<span className="ml-2 text-lg font-light">&#8594;</span>
+						</button>
+					</div>
+					<p className="text-gray-800 leading-relaxed mb-6 text-center">{curr.desc}</p>
+					<button
+						className="w-60 bg-gray-500 text-white py-2 text-base font-medium tracking-wide mb-4 shadow-none rounded-none hover:bg-gray-600 transition"
+						onClick={() => router.push('/contact')}
+					>
+						CONTACT
+					</button>
+				</div>
+			</div>
+		</div>
+		</>
 	);
 }

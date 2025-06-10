@@ -88,8 +88,8 @@ export default function ContactForm() {
           <div>
             <label className="block text-xs font-medium text-gray-700 mb-1 uppercase tracking-wide">Country/Region</label>
             <select className="block w-full border-b border-gray-400 bg-transparent px-2 py-2 text-gray-900 focus:outline-none focus:border-teal-600 appearance-none">
-              <option>United States</option>
               <option>Nepal</option>
+              <option>United States</option>
               <option>India</option>
               <option>Other</option>
             </select>

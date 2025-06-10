@@ -7,9 +7,9 @@ const About = () => {
         {/* Image */}
         <div className="lg:w-[33.333%] w-full flex-shrink-0">
           <img
-            src="/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM (2).jpeg"
+            src="/assets/Grey Modern Professional Business Project Presentation(7).png"
             alt="Chitwan Tourism Hub"
-            className="w-full h-full object-cover min-h-[340px]"
+            className="w-full h-full  min-h-[340px]"
             loading="lazy"
           />
         </div>

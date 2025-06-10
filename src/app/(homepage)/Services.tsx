@@ -2,17 +2,17 @@ import React from "react";
 
 const services = [
 	{
-		title: "HONEYMOON EXPERIENCE",
+		title: "Wide Roads & Connectivity",
 		image: "/assets/WhatsApp Image 2025-06-02 at 8.02.58 PM.jpeg",
 		button: "Explore",
 	},
 	{
-		title: "JOURNEYS TO WELLNESS",
+		title: "Luxury Properties",
 		image: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM (1).jpeg",
 		button: "Discover",
 	},
 	{
-		title: "COVID-19 UPDATES",
+		title: "Urban Amenities",
 		image: "/assets/WhatsApp Image 2025-06-02 at 8.03.01 PM (2).jpeg",
 		button: "Read More",
 	},
