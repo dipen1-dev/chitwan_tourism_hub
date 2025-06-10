@@ -2,19 +2,19 @@
 
 export default function LandDesign() {
   return (
-    <section className="relative mx-20 w-full flex flex-col items-center justify-center bg-gradient-to-b  py-12">
+    <section className="relative w-full flex flex-col items-center justify-center bg-gradient-to-b py-12">
       {/* Decorative Top Left Accent */}
       {/* <div className="absolute top-0 left-0 w-24 h-24 bg-gradient-to-br from-teal-600/10 to-transparent z-10 pointer-events-none" /> */}
       {/* Decorative Bottom Right Accent */}
       <div className="absolute bottom-0 right-0 w-24 h-24 bg-gradient-to-tl from-teal-600/10 to-transparent z-10 pointer-events-none" />
 
-      <div className="relative w-full flex flex-col items-center px-2">
+      <div className="relative w-full max-w-4xl flex flex-col items-center px-2">
         {/* Map Image */}
         <div className="w-full flex justify-center items-center mb-6">
           <img
             src="/assets/Grey Modern Professional Business Project Presentation.png"
             alt="Land Design Map"
-            className="object-contain w-full max-h-[80vh]  bg-white"
+            className="object-contain w-full max-h-[80vh] bg-white"
             draggable={false}
           />
         </div>
