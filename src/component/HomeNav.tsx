@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Properties", href: "/property" },
+  { label: "Properties", href: "/property/3bhk" },
   { label: "Contact", href: "/contact" },
   { label: "About", href: "/about" },
 ];
@@ -20,14 +20,15 @@ export default function HomeNavbar() {
   }, []);
 
   return (
+    
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300`}
+      className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300   ${scrolled ? "w-full bg-white shadow-md" : "bg-transparent"}`}
     >
       {/* Desktop Navbar */}
       <nav
         className={`
           max-w-7xl mx-auto hidden md:flex items-center justify-between px-6 py-3
-          ${scrolled ? "bg-white shadow-md" : "bg-transparent"}
+          
         `}
         style={{ backdropFilter: scrolled ? "none" : "blur(2px)" }}
       >

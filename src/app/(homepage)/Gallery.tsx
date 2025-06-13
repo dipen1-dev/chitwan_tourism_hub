@@ -1,27 +1,29 @@
 import React from "react";
 
 const packages = [
-	{
-		title: "3 BHK - Offer Available",
-		img: "/assets/Grey Modern Professional Business Project Presentation(1).png",
-		link: "/property",
-	},
-	{
-		title: "Luxury 4 BHK",
-		img: "/assets/Grey Modern Professional Business Project Presentation(2).png",
-		// img: "/assets/WhatsApp Image 2025-06-02 at 8.03.02 PM (1).jpeg",
-		link: "/property",
-	},
-	{
-		title: "5 BHK - Exclusive Offer",
-		img: "/assets/Grey Modern Professional Business Project Presentation(3).png",
-		link: "/property",
-	},
+  {
+    title: "3 BHK - Offer Available",
+    img: "/assets/Grey Modern Professional Business Project Presentation(1).png",
+    link: "/property/3bhk",
+    slug: "3bhk",
+  },
+  {
+    title: "Luxury 4 BHK",
+    img: "/assets/Grey Modern Professional Business Project Presentation(2).png",
+    link: "/property/4bhk",
+    slug: "4bhk",
+  },
+  {
+    title: "5 BHK - Exclusive Offer",
+    img: "/assets/Grey Modern Professional Business Project Presentation(3).png",
+    link: "/property/5bhk",
+    slug: "5bhk",
+  },
 ];
 
 export default function Gallery() {
 	return (
-		<section className="w-full ">
+		<section className="w-full max-w-7xl mx-auto ">
 			<div className="grid grid-cols-1 md:grid-cols-2 grid-rows-2 w-full h-[120vw] min-h-[800px] max-h-[1200px]">
 				{/* Top Left */}
 				<div className="relative h-full w-full group overflow-hidden">
@@ -47,7 +49,7 @@ export default function Gallery() {
 								<span className="text-2xl font-semibold">$1,024</span>
 							</div>
 							<a
-								href="/property"
+								href="/property/3bhk"
 								className="px-7 py-2 bg-teal-600 text-white font-medium tracking-wide"
 								style={{
 									borderRadius: 0,
@@ -78,7 +80,7 @@ export default function Gallery() {
 					{/* Overlay Content */}
 					<div className="absolute bottom-0 right-0 w-full p-8 flex justify-end bg-gradient-to-t from-black/40 via-transparent to-transparent">
 						<a
-							href="/property"
+							href="/property/3bhk"
 							className="text-white text-base font-light tracking-wide underline underline-offset-4 hover:text-green-200 transition"
 						>
 							VIEW ALL <span className="font-bold">PROPERTY</span>
@@ -96,7 +98,7 @@ export default function Gallery() {
 					{/* Vertical Text */}
 					<div className="absolute left-4 top-1/2 -translate-y-1/2 flex flex-col items-center select-none">
 						<span className="text-white text-xs tracking-widest font-light opacity-90 rotate-[-90deg] whitespace-nowrap">
-						<a href="/property">
+						<a href="/property/3bhk">
 						
 							VIEW ALL OFFERS
 						</a>
@@ -135,10 +137,11 @@ export default function Gallery() {
 											{pkg.title}
 										</div>
 										<a
-											href={pkg.link}
-											className="text-teal-600 text-sm font-normal uppercase tracking-wide hover:underline"
-											style={{ letterSpacing: "0.04em" }}
-										>
+      href={`/property/${pkg.slug}`} // Use a slug or id for each property
+      className="text-teal-600 text-sm font-normal uppercase tracking-wide hover:underline"
+      style={{ letterSpacing: "0.04em" }}
+    //   onClick={e => e.stopPropagation()}
+    >
 											VIEW OFFER
 										</a>
 									</div>
@@ -147,7 +150,7 @@ export default function Gallery() {
 						</ul>
 						<div className="text-right">
 							<a
-								href="/property"
+								href="/property/3bhk"
 								className="text-gray-700 text-base uppercase tracking-wider hover:text-teal-700 font-normal"
 								style={{ letterSpacing: "0.04em" }}
 							>

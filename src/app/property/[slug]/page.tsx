@@ -1,7 +1,7 @@
 'use client'
 import Navbar from '@/component/Navbar';
-import { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useState, useEffect } from 'react';
+import { useParams, useRouter } from 'next/navigation';
 
 const properties = [
 	{
@@ -27,10 +27,30 @@ const properties = [
 	},
 ];
 
+const slugToIndex: Record<string, number> = {
+	'3bhk': 0,
+	'4bhk': 1,
+	'5bhk': 2,
+};
+
 export default function PropertySlider() {
-	const [currentIndex, setCurrentIndex] = useState(0);
-	const curr = properties[currentIndex];
+	const { slug } = useParams();
 	const router = useRouter();
+
+	const initialIndex = slug && typeof slug === 'string' && slugToIndex[slug.toLowerCase()] !== undefined
+		? slugToIndex[slug.toLowerCase()]
+		: 0;
+
+	const [currentIndex, setCurrentIndex] = useState(initialIndex);
+
+	// Update currentIndex if slug changes (e.g., via navigation)
+	useEffect(() => {
+		if (slug && typeof slug === 'string' && slugToIndex[slug.toLowerCase()] !== undefined) {
+			setCurrentIndex(slugToIndex[slug.toLowerCase()]);
+		}
+	}, [slug]);
+
+	const curr = properties[currentIndex];
 
 	const prevSlide = () => setCurrentIndex((i) => (i - 1 + properties.length) % properties.length);
 	const nextSlide = () => setCurrentIndex((i) => (i + 1) % properties.length);
@@ -39,7 +59,7 @@ export default function PropertySlider() {
 		<>
 		<Navbar/>
 		{/* Desktop */}
-		<div className="hidden md:flex mt-16 h-screen relative bg-white">
+		<div className="hidden max-w-7xl m-auto md:flex mt-16 h-screen relative bg-white">
 			{/* Navigation - Left */}
 			<nav className="w-1/8 bg-white/80 flex flex-col justify-center items-end pr-8 z-10">
 				<ul className="space-y-12">
@@ -107,7 +127,7 @@ export default function PropertySlider() {
 					<p className="text-gray-800 leading-relaxed mb-6 text-center">{curr.desc}</p>
 					<button
 						className="w-full bg-gray-500 text-white py-2 text-base font-medium tracking-wide mb-4 shadow-none rounded-none hover:bg-gray-600 transition"
-						onClick={() => router.push('/property')}
+						onClick={() => router.push('/property/3bhk')}
 					>
 						CONTACT
 					</button>

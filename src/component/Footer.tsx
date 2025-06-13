@@ -64,7 +64,7 @@ export default function Footer() {
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-gray-500 font-medium">
             <a href="/">Home</a>
             <a href="/gallery">Gallery</a>
-            <a href="/property">Properties</a>
+            <a href="/property/3bhk">Properties</a>
             <a href="/contact">Contact</a>
             <a href="/about">About</a>
           </div>

@@ -65,7 +65,7 @@ export default function Hero() {
             minWidth: "120px"
           }}
         >
-          <a href="/property" className="w-full h-full flex items-center justify-center">
+          <a href="/property/3bhk" className="w-full h-full flex items-center justify-center">
             VIEW OFFER
           </a>
         </button>
