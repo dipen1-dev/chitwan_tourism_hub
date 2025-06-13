@@ -1,13 +1,14 @@
 import Navbar from '@/component/Navbar'
 import React from 'react'
-import Hero from './Hero'
-import Info from './Info'
-import Gallery from './Gallery'
-import About from './About'
-import Services from './Services'
+// import Hero from '../(homepage)/Hero'
+import Info from '../(homepage)/Info'
+import Gallery from '../(homepage)/Gallery'
+import About from '../(homepage)/About'
+import Services from '../(homepage)/Services'
 import Footer from '@/component/Footer'
 import HomeNavbar from '@/component/HomeNav'
-import LandDesign from './LandDesign'
+import LandDesign from '../(homepage)/LandDesign'
+import Hero from '../(homepage)/Hero'
 
 const HomePage = () => {
   return (
