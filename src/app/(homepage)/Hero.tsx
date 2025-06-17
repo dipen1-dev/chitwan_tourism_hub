@@ -1,13 +1,18 @@
 'use client'
-import React from "react";
+import React, { useRef } from "react";
 
 export default function Hero() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+
+
   return (
-    <section className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
+    <section className="relative min-h-[90vh] h-[90vh] w-full overflow-hidden flex items-center justify-center">
     {/* Background Video */}
     <video
+        ref={videoRef}
         className="absolute inset-0 w-full h-full object-cover"
-        src="/assets/videos/droneshot.mp4"
+        src="/assets/videos/cth.mp4"
         //  src="https://cdn.pixabay.com/video/2024/06/04/215260_large.mp4"
         autoPlay
         loop
@@ -15,7 +20,7 @@ export default function Hero() {
         playsInline
     />
     {/* Overlay */}
-    <div className="absolute inset-0 bg-black/40" />
+    <div className="absolute inset-0 bg-black/10" />
 
     {/* Floating Cards */}
     {/* Booking Card */}

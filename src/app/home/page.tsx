@@ -14,7 +14,7 @@ const HomePage = () => {
   return (
     <>
             <HomeNavbar />
-      <div className="space-y-16">
+      <div className="space-y-8">
         <Hero />
         <Info />
         <LandDesign/>

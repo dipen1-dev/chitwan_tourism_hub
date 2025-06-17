@@ -50,10 +50,10 @@ export default function Footer() {
         </div>
         {/* Social Icons */}
         <div className="flex space-x-4 mb-6">
-          <a href="#" aria-label="Twitter" className="text-gray-500 hover:text-teal-600 text-xl"><FaTwitter /></a>
-          <a href="#" aria-label="Facebook" className="text-gray-500 hover:text-teal-600 text-xl"><FaFacebookF /></a>
-          <a href="#" aria-label="Instagram" className="text-gray-500 hover:text-teal-600 text-xl"><FaInstagram /></a>
-          <a href="#" aria-label="YouTube" className="text-gray-500 hover:text-teal-600 text-xl"><FaYoutube /></a>
+          {/* <a href="#" aria-label="Twitter" className="text-gray-500 hover:text-teal-600 text-xl"><FaTwitter /></a> */}
+          <a href="https://www.facebook.com/profile.php?id=100083943236420" target="_blank" aria-label="Facebook" className="text-gray-500 hover:text-teal-600 text-xl"><FaFacebookF /></a>
+          {/* <a href="#" aria-label="Instagram" className="text-gray-500 hover:text-teal-600 text-xl"><FaInstagram /></a> */}
+          <a href="https://www.youtube.com/@cosmorealestates" target="_blank" aria-label="YouTube" className="text-gray-500 hover:text-teal-600 text-xl"><FaYoutube /></a>
         </div>
         {/* Foundation Button */}
         <button className="border border-gray-400 px-4 py-2 rounded text-xs text-gray-700 hover:bg-gray-100 transition mb-8">
@@ -71,9 +71,9 @@ export default function Footer() {
         </div>
         {/* Address */}
         <div className="w-full text-center text-xs text-gray-400 mt-4">
-          Chitwan - 01, Ghandaki, Nepal
+          Chanauli, Chitwan, Nepal 
            {/* <a href="#" className="text-teal-600 font-semibold">GET DIRECTIONS</a> */}
-            | +977 000 000 000 000 | chitwan-tourism-hub@cosmorealestates.com
+            | 977 1 5314512 | chitwantourismhub25@gmail.com
         </div>
       </div>
     </footer>
