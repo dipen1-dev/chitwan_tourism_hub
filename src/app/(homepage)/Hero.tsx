@@ -7,7 +7,7 @@ export default function Hero() {
 
 
   return (
-    <section className="relative min-h-[90vh] h-[90vh] w-full overflow-hidden flex items-center justify-center">
+    <section className="relative min-h-[65vh] h-[65vh] w-full overflow-hidden flex items-center justify-center">
     {/* Background Video */}
     <video
         ref={videoRef}
@@ -46,15 +46,15 @@ export default function Hero() {
     </div> */}
 
     {/* Offer Card */}
-    <div className="absolute bottom-16 gap-4 right-16 z-20 bg-white/70 backdrop-blur-md shadow-lg p-4 flex w-[400px] max-w-full hidden md:flex">
+    <div className="absolute bottom-12 gap-4 right-16 z-20 bg-white/70 backdrop-blur-md shadow-lg p-4 flex w-[400px] max-w-full hidden md:flex">
       <img
         src="/assets/Grey Modern Professional Business Project Presentation(1).png"
         alt="Resort"
         className="rounded mr-3 mt-1 object-cover w-20 h-16"
       />
       <div className="flex-1">
-        <div className="font-semibold text-gray-800 text-sm mb-1">3 BHK - Offer Available</div>
-        <div className="text-xs text-gray-600 mb-2">Book your stay and receive a free night</div>
+        <div className="font-semibold text-gray-800 text-sm mb-4">3 BHK / 4 BHK / 5BHK - Available</div>
+        {/* <div className="text-xs text-gray-600 mb-2">Book your stay and receive a free night</div> */}
         <button
           className="px-7 py-2 bg-teal-600 text-white font-medium tracking-wide"
           style={{

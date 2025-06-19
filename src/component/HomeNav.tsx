@@ -27,7 +27,7 @@ export default function HomeNavbar() {
       {/* Desktop Navbar */}
       <nav
         className={`
-          max-w-7xl mx-auto hidden md:flex items-center justify-between px-6 py-3
+          max-w-7xl mx-auto hidden md:flex items-center justify-between px-6 
           
         `}
         style={{ backdropFilter: scrolled ? "none" : "blur(2px)" }}

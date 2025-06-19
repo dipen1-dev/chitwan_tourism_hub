@@ -24,16 +24,15 @@ const packages = [
 export default function Gallery() {
 	return (
 		<section className="w-full max-w-7xl mx-auto ">
-			<div className="grid grid-cols-1 md:grid-cols-2 grid-rows-2 w-full h-[120vw] min-h-[800px] max-h-[1200px]">
+			<div className="grid grid-cols-1 md:grid-cols-2  w-full gap-8 ">
 				{/* Top Left */}
-				<div className="relative h-full w-full group overflow-hidden">
+				{/* <div className="relative h-full w-full group overflow-hidden">
 					<img
 						src="/assets/Grey Modern Professional Business Project Presentation(1).png"
 						alt="One Bed Jungle Villas"
 						className="w-full h-full transition-transform duration-500 ease-in-out group-hover:scale-105"
 						draggable={false}
 					/>
-					{/* Overlay Content */}
 					<div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/60 via-black/10 to-transparent flex flex-col items-start">
 						<div className="text-white text-2xl md:text-3xl font-semibold mb-1">
 							Luxurious 3 BHK
@@ -68,7 +67,7 @@ export default function Gallery() {
 							</a>
 						</div>
 					</div>
-				</div>
+				</div> */}
 				{/* Top Right */}
 				<div className="relative h-full w-full group overflow-hidden">
 					<img
@@ -77,7 +76,6 @@ export default function Gallery() {
 						className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
 						draggable={false}
 					/>
-					{/* Overlay Content */}
 					<div className="absolute bottom-0 right-0 w-full p-8 flex justify-end bg-gradient-to-t from-black/40 via-transparent to-transparent">
 						<a
 							href="/property/3bhk"
@@ -88,14 +86,13 @@ export default function Gallery() {
 					</div>
 				</div>
 				{/* Bottom Left */}
-				<div className="relative h-full w-full group overflow-hidden">
+				{/* <div className="relative h-full w-full group overflow-hidden">
 					<img
 						src="/assets/WhatsApp Image 2025-06-02 at 8.03.00 PM (1).jpeg"
 						alt="Summer Getaway"
 						className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
 						draggable={false}
 					/>
-					{/* Vertical Text */}
 					<div className="absolute left-4 top-1/2 -translate-y-1/2 flex flex-col items-center select-none">
 						<span className="text-white text-xs tracking-widest font-light opacity-90 rotate-[-90deg] whitespace-nowrap">
 						<a href="/property/3bhk">
@@ -104,7 +101,7 @@ export default function Gallery() {
 						</a>
 						</span>
 					</div>
-				</div>
+				</div> */}
 				{/* Bottom Right: Packages */}
 				<div className="relative bg-white flex flex-col justify-center px-10 py-12 overflow-hidden">
 					{/* Palm leaf overlay */}
