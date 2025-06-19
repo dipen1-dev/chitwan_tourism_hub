@@ -26,6 +26,7 @@ export default function Gallery() {
 		<section className="w-full max-w-7xl mx-auto ">
 			<div className="grid grid-cols-1 md:grid-cols-2  w-full gap-8 ">
 				{/* Top Left */}
+
 				{/* <div className="relative h-full w-full group overflow-hidden">
 					<img
 						src="/assets/Grey Modern Professional Business Project Presentation(1).png"
